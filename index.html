@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HarborLend · Lending dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body>
+    <!-- React mounts the dashboard into this empty div. -->
+    <div id="root">Loading HarborLend dashboard…</div>
+
+    <!-- Local React libraries. No external API is used. -->
+    <script src="vendor/react.production.min.js"></script>
+    <script src="vendor/react-dom.production.min.js"></script>
+    <script src="vendor/babel.min.js"></script>
+
+    <!-- Metric helpers, then the dashboard UI. -->
+    <script src="js/metrics.js"></script>
+    <script type="text/babel" src="js/app.jsx"></script>
+  </body>
+</html>
